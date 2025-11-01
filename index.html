@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crema e Cioccolato - Bar Gelateria</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header id="top">
+    <div class="logo">
+      <img src="logo.png" alt="Crema e Cioccolato Logo">
+    </div>
+    <h1>Crema e Cioccolato</h1>
+    <p>Bar · Gelateria · Pasticceria artigianale</p>
+  </header>
+
+  <nav>
+    <a href="#chi-siamo">Chi siamo</a>
+    <a href="#menu">Menu</a>
+    <a href="#galleria">Galleria</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+
+  <!-- Chi siamo -->
+  <section id="chi-siamo">
+    <h2>Chi siamo</h2>
+    <p>Benvenuti alla Gelateria <strong>Crema e Cioccolato</strong>! Produciamo gelati artigianali, dolci freschi e caffè di alta qualità. Un luogo dove ogni momento diventa dolce e speciale.</p>
+  </section>
+
+  <!-- Menu a schede -->
+  <section id="menu">
+    <h2>Il nostro Menu</h2>
+    <div class="tab-menu">
+      <button class="tab-link active" data-tab="Gelati">Gelati</button>
+      <button class="tab-link" data-tab="Caffè">Caffè & Colazioni</button>
+      <button class="tab-link" data-tab="Dolci">Dolci & Torte</button>
+    </div>
+    <div id="Gelati" class="tab-content active">
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/ice-cream-1239025_1280.jpg" alt="Gelato artigianale">
+        <h3>Gelati Artigianali</h3>
+        <p>Ingredienti freschi e naturali, gusti sempre nuovi!</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2017/09/22/19/28/ice-cream-2761067_1280.jpg" alt="Sorbetti">
+        <h3>Sorbetti</h3>
+        <p>Frutta di stagione trasformata in dolcezza fresca.</p>
+      </div>
+    </div>
+
+    <div id="Caffè" class="tab-content">
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2017/09/22/19/28/coffee-2771077_1280.jpg" alt="Caffè espresso">
+        <h3>Caffè Espresso</h3>
+        <p>Profumato e cremoso, perfetto per iniziare la giornata.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/03/35/cafe-1869934_1280.jpg" alt="Colazioni">
+        <h3>Colazioni</h3>
+        <p>Brioche fresche e cappuccino per un risveglio dolce.</p>
+      </div>
+    </div>
+
+    <div id="Dolci" class="tab-content">
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2015/04/08/13/13/cake-712665_1280.jpg" alt="Torte">
+        <h3>Torte Artigianali</h3>
+        <p>Perfette per compleanni o momenti speciali.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.pixabay.com/photo/2017/06/02/18/24/dessert-2366700_1280.jpg" alt="Dolci">
+        <h3>Dessert</h3>
+        <p>Dolcezza pura, fresca ogni giorno.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galleria -->
+  <section id="galleria">
+    <h2>Galleria</h2>
+    <div class="gallery">
+      <a href="#img1" class="gallery-item"><img src="https://cdn.pixabay.com/photo/2017/08/07/11/57/ice-cream-2603211_1280.jpg" alt="Gelato cremoso"></a>
+      <a href="#img2" class="gallery-item"><img src="https://cdn.pixabay.com/photo/2016/11/29/03/35/cafe-1869934_1280.jpg" alt="Caffè e pasticceria"></a>
+      <a href="#img3" class="gallery-item"><img src="https://cdn.pixabay.com/photo/2017/08/07/11/57/ice-cream-2603213_1280.jpg" alt="Dolci artigianali"></a>
+    </div>
+
+    <div id="img1" class="lightbox"><a href="#"><img src="https://cdn.pixabay.com/photo/2017/08/07/11/57/ice-cream-2603211_1280.jpg"></a></div>
+    <div id="img2" class="lightbox"><a href="#"><img src="https://cdn.pixabay.com/photo/2016/11/29/03/35/cafe-1869934_1280.jpg"></a></div>
+    <div id="img3" class="lightbox"><a href="#"><img src="https://cdn.pixabay.com/photo/2017/08/07/11/57/ice-cream-2603213_1280.jpg"></a></div>
+  </section>
+
+  <!-- Contatti -->
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <p>📍 Via Paolo Ferrari 62, Modena (MO)</p>
+    <p>📞 3287122154// Menu a schede
+const tabLinks = document.querySelectorAll('.tab-link');
+const tabContents = document.querySelectorAll('.tab-content');
+
+tabLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    tabLinks.forEach(btn => btn.classList.remove('active'));
+    tabContents.forEach(tab => tab.classList.remove('active'));
+    link.classList.add('active');
+    document.getElementById(link.dataset.tab).classList.add('active');
+  });
+});
+</p>
+    <p>✉️ <a href="mailto:info@cremaecioccolato.it">info@cremaecioccolato.it</a></p>/* Stile professionale e moderno */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Poppins', sans-serif; background:#fff8f0; color:#333; line-height:1.6; }
+header { background: linear-gradient(135deg, #f7c59f, #f0a56b); text-align:center; padding:60px 20px; color:#5a2a00; }
+header h1 { font-size:3em; margin-bottom:10px; }
+header p { font-size:1.3em; }
+nav { display:flex; justify-content:center; background-color:#5a2a00; flex-wrap:wrap; }
+nav a { padding:15px 25px; color:#fff; font-weight:600; transition:0.3s; }
+nav a:hover { background-color:#f7c59f; color:#5a2a00; }
+section { max-width:1100px; margin:auto; padding:60px 20px; text-align:center; }
+section h2 { font-size:2.2em; margin-bottom:20px; color:#5a2a00; }
+.menu, .gallery, .tab-content { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:25px; margin-top:30px; }
+.card, .gallery-item { background:#fff; border-radius:15px; padding:20px; box-shadow:0 8px 20px rgba(0,0,0,0.1); transition:transform 0.3s,box-shadow 0.3s; cursor:pointer; overflow:hidden; }
+.card:hover, .gallery-item:hover { transform:translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.15); }
+.card img, .gallery-item img { width:100%; border-radius:12px; display:block; margin-bottom:15px; }
+.tab-menu { display:flex; justify-content:center; margin-bottom:30px; flex-wrap:wrap; }
+.tab-menu button { background:#f7c59f; border:none; padding:12px 25px; margin:5px; font-weight:600; border-radius:10px; cursor:pointer; transition:0.3s; }
+.tab-menu button:hover, .tab-menu button.active { background:#5a2a00; color:#fff; }
+.tab-content { display:none; }
+.tab-content.active { display:grid; }
+.lightbox { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); justify-content:center; align-items:center; z-index:1000; }
+.lightbox img { max-width:90%; max-height:90%; border-radius:15px; }
+.lightbox:target { display:flex; }
+footer { background:#5a2a00; color:#fff; text-align:center; padding:30px 20px; }
+footer a { color:#f7c59f; }
+@media(max-width:600px){ header h1{font-size:2em;} nav a{padding:12px 15px;} }
+
+    <p>🕒 Orari: Lun–Dom 7:30 – 20:00</p>
+  </section>
+https://chatgpt.com/backend-api/estuary/content?id=file_00000000e3b472438ee1a4e547e0aae3&ts=489446&p=fs&cid=1&sig=fd7dc146e678495cbbe3ed9126fbc92e9cbe5b20ccb16274cd3d5ee9a4ddae9d&v=0
+  <footer>
+    <p>© 2025 Crema e Cioccolato · Tutti i diritti riservati</p>
+    <p><a href="#top">Torna su</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
